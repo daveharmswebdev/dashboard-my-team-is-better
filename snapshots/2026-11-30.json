@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T17:01:07.332Z",
+  "timezone": "America/Chicago",
+  "run": {
+    "label": "Run 46468416610",
+    "url": "https://github.com/daveharmswebdev/dashboard-my-team-is-better/actions/runs/46468416610"
+  },
+  "repo": "daveharmswebdev/my-team-is-better",
+  "status": {
+    "appUrl": null,
+    "health": null,
+    "deploy": null,
+    "deployUnavailable": "Render connection not set up yet",
+    "ci": {
+      "conclusion": "success",
+      "url": "https://github.com/daveharmswebdev/my-team-is-better/actions/runs/40898290798",
+      "finishedAt": "2026-10-29T15:13:19Z",
+      "commit": "2b07cd81ed86640845b172b9c40149a3c8361ef4"
+    }
+  },
+  "digest": {
+    "windowStart": "2026-11-29T17:01:07.332Z",
+    "shippedToday": [],
+    "shippedThisWeek": [],
+    "needsYou": [],
+    "inProgress": [],
+    "upNext": [
+      {
+        "number": 203,
+        "title": "The persona smoke eval always skips in CI: add an ANTHROPIC_API_KEY secret and run it on persona-path PRs plus nightly",
+        "url": "https://github.com/daveharmswebdev/my-team-is-better/issues/203",
+        "status": "Todo",
+        "priority": "P2",
+        "kind": "Engineering",
+        "fromClient": false
+      },
+      {
+        "number": 462,
+        "title": "QB narration check after #457's cap: 'not' negations of margin words are rejected, and 'If you count his Houston years, it's a different story' passes",
+        "url": "https://github.com/daveharmswebdev/my-team-is-better/issues/462",
+        "status": "Todo",
+        "priority": "P2",
+        "kind": "Engineering",
+        "fromClient": false
+      },
+      {
+        "number": 87,
+        "title": "engine: CFB Elo constants are an uncalibrated first pass",
+        "url": "https://github.com/daveharmswebdev/my-team-is-better/issues/87",
+        "status": "Todo",
+        "priority": "P3",
+        "kind": "Engineering",
+        "fromClient": false
+      },
+      {
+        "number": 92,
+        "title": "Collapse TeamsOut's transitional teams/team_details duplication once #80 has shipped",
+        "url": "https://github.com/daveharmswebdev/my-team-is-better/issues/92",
+        "status": "Todo",
+        "priority": "P3",
+        "kind": "Engineering",
+        "fromClient": false
+      },
+      {
+        "number": 98,
+        "title": "engine: elo_career silently assumes contiguous season coverage",
+        "url": "https://github.com/daveharmswebdev/my-team-is-better/issues/98",
+        "status": "Todo",
+        "priority": "P3",
+        "kind": "Engineering",
+        "fromClient": false
+      }
+    ],
+    "boardUrl": "https://github.com/users/daveharmswebdev/projects/4"
+  }
+}
