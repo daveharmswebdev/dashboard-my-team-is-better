@@ -1,40 +1,73 @@
 {
   "schemaVersion": 1,
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T17:06:28.404Z",
+  "generatedAt": "2026-11-30T23:02:46.673Z",
   "timezone": "America/Chicago",
   "run": {
-    "label": "Run 46469441918",
-    "url": "https://github.com/daveharmswebdev/dashboard-my-team-is-better/actions/runs/46469441918"
+    "label": "Run 46532821380",
+    "url": "https://github.com/daveharmswebdev/dashboard-my-team-is-better/actions/runs/46532821380"
   },
   "repo": "daveharmswebdev/my-team-is-better",
   "status": {
     "appUrl": "https://my-team-is-better-api.onrender.com",
     "health": {
-      "checkedAt": "2026-11-30T17:06:28.857Z",
+      "checkedAt": "2026-11-30T23:02:46.974Z",
       "ok": true,
       "httpStatus": 200,
-      "ms": 221,
+      "ms": 93,
       "error": null
     },
     "deploy": {
       "status": "live",
-      "commit": "bd28abcf0537def2d1ad85f3d8188b641766c545",
-      "commitMessage": "api: delete dead list_all_team_names and its \"live grounding\" prose (closes #336) (#490)",
-      "commitUrl": "https://github.com/daveharmswebdev/my-team-is-better/commit/bd28abcf0537def2d1ad85f3d8188b641766c545",
-      "finishedAt": "2026-10-29T14:42:24.785109Z"
+      "commit": "87f938b04fa83fd4bcced935bcbce6586ce92512",
+      "commitMessage": "api: share one Anthropic client and one Postgres pool per process (closes #207) (#496)",
+      "commitUrl": "https://github.com/daveharmswebdev/my-team-is-better/commit/87f938b04fa83fd4bcced935bcbce6586ce92512",
+      "finishedAt": "2026-11-30T18:59:46.382963Z"
     },
     "deployUnavailable": null,
     "ci": {
       "conclusion": "success",
-      "url": "https://github.com/daveharmswebdev/my-team-is-better/actions/runs/40898290798",
-      "finishedAt": "2026-10-29T15:13:19Z",
-      "commit": "2b07cd81ed86640845b172b9c40149a3c8361ef4"
+      "url": "https://github.com/daveharmswebdev/my-team-is-better/actions/runs/46489995115",
+      "finishedAt": "2026-11-30T19:01:49Z",
+      "commit": "87f938b04fa83fd4bcced935bcbce6586ce92512"
     }
   },
   "digest": {
-    "windowStart": "2026-11-29T17:06:28.404Z",
-    "shippedToday": [],
+    "windowStart": "2026-11-29T23:02:46.673Z",
+    "shippedToday": [
+      {
+        "number": 496,
+        "title": "api: share one Anthropic client and one Postgres pool per process (closes #207)",
+        "url": "https://github.com/daveharmswebdev/my-team-is-better/pull/496",
+        "mergedAt": "2026-11-30T18:57:43Z",
+        "clientNote": null,
+        "requirements": []
+      },
+      {
+        "number": 495,
+        "title": "engine: warn when elo_career rates over un-ingested seasons (closes #98)",
+        "url": "https://github.com/daveharmswebdev/my-team-is-better/pull/495",
+        "mergedAt": "2026-11-30T18:52:59Z",
+        "clientNote": null,
+        "requirements": []
+      },
+      {
+        "number": 494,
+        "title": "web e2e: type MEASURE_LEDGER as a page.evaluate callback (closes #271)",
+        "url": "https://github.com/daveharmswebdev/my-team-is-better/pull/494",
+        "mergedAt": "2026-11-30T18:44:29Z",
+        "clientNote": null,
+        "requirements": []
+      },
+      {
+        "number": 493,
+        "title": "docs(CLAUDE.md): list the pr-body gate; agent definitions don't reload live (closes #321)",
+        "url": "https://github.com/daveharmswebdev/my-team-is-better/pull/493",
+        "mergedAt": "2026-11-30T18:39:43Z",
+        "clientNote": null,
+        "requirements": []
+      }
+    ],
     "shippedThisWeek": [],
     "needsYou": [],
     "inProgress": [],
@@ -76,12 +109,12 @@
         "fromClient": false
       },
       {
-        "number": 98,
-        "title": "engine: elo_career silently assumes contiguous season coverage",
-        "url": "https://github.com/daveharmswebdev/my-team-is-better/issues/98",
+        "number": 133,
+        "title": "Persona narration never mentions a team's tie game, even when its W-L-T record includes one",
+        "url": "https://github.com/daveharmswebdev/my-team-is-better/issues/133",
         "status": "Todo",
         "priority": "P3",
-        "kind": "Engineering",
+        "kind": "Bug",
         "fromClient": false
       }
     ],
