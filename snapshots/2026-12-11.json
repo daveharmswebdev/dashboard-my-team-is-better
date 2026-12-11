@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T13:02:22.867Z",
+  "timezone": "America/Chicago",
+  "run": {
+    "label": "Run 48788008775",
+    "url": "https://github.com/daveharmswebdev/dashboard-my-team-is-better/actions/runs/48788008775"
+  },
+  "repo": "daveharmswebdev/my-team-is-better",
+  "status": {
+    "appUrl": "https://my-team-is-better-api.onrender.com",
+    "health": {
+      "checkedAt": "2026-12-11T13:02:23.298Z",
+      "ok": true,
+      "httpStatus": 200,
+      "ms": 187,
+      "error": null
+    },
+    "deploy": {
+      "status": "live",
+      "commit": "87f938b04fa83fd4bcced935bcbce6586ce92512",
+      "commitMessage": "api: share one Anthropic client and one Postgres pool per process (closes #207) (#496)",
+      "commitUrl": "https://github.com/daveharmswebdev/my-team-is-better/commit/87f938b04fa83fd4bcced935bcbce6586ce92512",
+      "finishedAt": "2026-11-30T18:59:46.382963Z"
+    },
+    "deployUnavailable": null,
+    "ci": {
+      "conclusion": "success",
+      "url": "https://github.com/daveharmswebdev/my-team-is-better/actions/runs/46489995115",
+      "finishedAt": "2026-11-30T19:01:49Z",
+      "commit": "87f938b04fa83fd4bcced935bcbce6586ce92512"
+    }
+  },
+  "digest": {
+    "windowStart": "2026-12-10T13:02:22.867Z",
+    "shippedToday": [],
+    "shippedThisWeek": [],
+    "needsYou": [],
+    "inProgress": [],
+    "upNext": [
+      {
+        "number": 203,
+        "title": "The persona smoke eval always skips in CI: add an ANTHROPIC_API_KEY secret and run it on persona-path PRs plus nightly",
+        "url": "https://github.com/daveharmswebdev/my-team-is-better/issues/203",
+        "status": "Todo",
+        "priority": "P2",
+        "kind": "Engineering",
+        "fromClient": false
+      },
+      {
+        "number": 462,
+        "title": "QB narration check after #457's cap: 'not' negations of margin words are rejected, and 'If you count his Houston years, it's a different story' passes",
+        "url": "https://github.com/daveharmswebdev/my-team-is-better/issues/462",
+        "status": "Todo",
+        "priority": "P2",
+        "kind": "Engineering",
+        "fromClient": false
+      },
+      {
+        "number": 87,
+        "title": "engine: CFB Elo constants are an uncalibrated first pass",
+        "url": "https://github.com/daveharmswebdev/my-team-is-better/issues/87",
+        "status": "Todo",
+        "priority": "P3",
+        "kind": "Engineering",
+        "fromClient": false
+      },
+      {
+        "number": 92,
+        "title": "Collapse TeamsOut's transitional teams/team_details duplication once #80 has shipped",
+        "url": "https://github.com/daveharmswebdev/my-team-is-better/issues/92",
+        "status": "Todo",
+        "priority": "P3",
+        "kind": "Engineering",
+        "fromClient": false
+      },
+      {
+        "number": 133,
+        "title": "Persona narration never mentions a team's tie game, even when its W-L-T record includes one",
+        "url": "https://github.com/daveharmswebdev/my-team-is-better/issues/133",
+        "status": "Todo",
+        "priority": "P3",
+        "kind": "Bug",
+        "fromClient": false
+      }
+    ],
+    "boardUrl": "https://github.com/users/daveharmswebdev/projects/4"
+  }
+}
